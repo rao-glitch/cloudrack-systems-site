@@ -164,7 +164,7 @@ export const finalCta = {
 export const contactInfo = {
   office: {
     label: 'Office',
-    lines: ['1825 W Walnut Hill Ln', 'Suite 120, #110, Irving - TX 75038'],
+    lines: ['1300 W Walnut Hill Ln', 'Suite 195, Irving - TX 75038'],
   },
   phone: {
     label: 'Telephone',
