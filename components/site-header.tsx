@@ -30,7 +30,7 @@ export function SiteHeader() {
     <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4 sm:px-6">
       <div
         className={cn(
-          'enterprise-transition mx-auto flex max-w-7xl items-center justify-between gap-6 rounded-[16px] border px-4 py-3 sm:px-6',
+          'enterprise-transition mx-auto flex max-w-7xl items-center justify-between gap-2 rounded-[16px] border px-4 py-3 sm:gap-6 sm:px-6',
           scrolled
             ? 'border-[rgba(31,41,55,0.12)] bg-white/88 shadow-[0_18px_60px_rgba(6,16,29,0.08)] backdrop-blur-[18px]'
             : 'border-transparent bg-white/55 backdrop-blur-[12px]',
@@ -39,7 +39,7 @@ export function SiteHeader() {
         <BrandLockup />
 
         <nav
-          className="hidden items-center gap-1 lg:flex"
+          className="hidden items-center gap-1 xl:flex"
           aria-label="Primary"
         >
           {navItems.map((item) => (
@@ -53,7 +53,7 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        <div className="hidden items-center gap-3 lg:flex">
+        <div className="hidden items-center gap-3 xl:flex">
           <CtaButton href={primaryCta.href} variant="primary">
             {primaryCta.label}
           </CtaButton>
@@ -62,7 +62,7 @@ export function SiteHeader() {
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="enterprise-transition inline-flex size-10 items-center justify-center rounded-[10px] border border-[rgba(31,41,55,0.16)] text-ink hover:bg-white lg:hidden"
+          className="enterprise-transition inline-flex size-10 shrink-0 items-center justify-center rounded-[10px] border border-[rgba(31,41,55,0.16)] text-ink hover:bg-white xl:hidden"
           aria-label="Open menu"
         >
           <Menu className="size-5" strokeWidth={1.6} />
@@ -78,7 +78,7 @@ export function SiteHeader() {
 
 function MobileDrawer({ onClose }: { onClose: () => void }) {
   return (
-    <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true">
+    <div className="fixed inset-0 z-50 xl:hidden" role="dialog" aria-modal="true">
       <button
         type="button"
         aria-label="Close menu"
@@ -91,7 +91,7 @@ function MobileDrawer({ onClose }: { onClose: () => void }) {
           <button
             type="button"
             onClick={onClose}
-            className="enterprise-transition inline-flex size-10 items-center justify-center rounded-[10px] border border-[rgba(31,41,55,0.16)] text-ink hover:bg-background"
+            className="enterprise-transition inline-flex size-10 shrink-0 items-center justify-center rounded-[10px] border border-[rgba(31,41,55,0.16)] text-ink hover:bg-background"
             aria-label="Close menu"
           >
             <X className="size-5" strokeWidth={1.6} />

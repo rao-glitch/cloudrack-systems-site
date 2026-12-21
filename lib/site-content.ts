@@ -164,12 +164,12 @@ export const finalCta = {
 export const contactInfo = {
   office: {
     label: 'Office',
-    lines: ['1300 W Walnut Hill Ln', 'Suite 195, Irving - TX 75038'],
+    lines: ['1825 W Walnut Hill Ln, Suite 120', 'Irving TX - 75038'],
   },
   phone: {
     label: 'Telephone',
-    display: '469-322-0322',
-    href: 'tel:+14693220322',
+    display: '214-433-3484',
+    href: 'tel:+12144333484',
   },
 }
 
